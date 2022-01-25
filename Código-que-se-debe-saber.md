@@ -2,12 +2,12 @@ var/dim (variable) = número de veces que se lee/hace una acción; valor predete
 
 var count = 4 guarda el número 4 en count, mientras que count == 4 compara y te dice si la condición es cierta o no
 
-for/foreach (iterar) = si se cumple la condición, hará el resultado/código siguiente hasta que se cancele (si no se cancela de alguna forma como poniendo count++ u otra suma será infinito); siempre espera tres campos, la declaración,la condición y la operación, las cuáles la primera y la tercera se pueden poner aparte pero siempre con el ;
+for/foreach (iterar) = si se cumple la condición, hará el código que se repite hasta que se cancele (si no se cancela de alguna forma como poniendo count++ u otra suma será infinito); siempre espera tres campos, la declaración,la condición y la operación, las cuáles la primera y la tercera se pueden poner aparte pero siempre con el ;
 
-if (si) = si se cumple la condición (de momento solo hemos visto de var), hace una expresión, si no, hace la otra (else)
+if (si) = si se cumple la condición (de momento solo hemos visto de var), hace un resultado, si no, hace el otro (else)
 
-_if (condición) es true, hace la expresión siguiente al if_
+_if (condición) es true, hace el resultado siguiente al if_
 
-else (≈si no) = si no se cumple la condición de if, hace la segunda expresión
+else (≈si no) = si no se cumple la condición de if, hace el segundo resultado
 
-_if (condición) es false, hace la expresión siguiente al else_
+_if (condición) es false, hace el resultado siguiente al else_
