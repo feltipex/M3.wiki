@@ -6,8 +6,8 @@ for/foreach (iterar) = si se cumple la condición, hará el resultado/código si
 
 if (si) = si se cumple la condición (de momento solo hemos visto de var), hace algo, si no, hace otra cosa (else)
 
-_if (condición) es true, hace lo siguiente al if_
+_if (condición) es true, hace la expresión siguiente al if_
 
 else (≈si no) = si no se cumple la condición de if, hace la segunda cosa
 
-_if (condición) es false, hace lo siguiente al else_
+_if (condición) es false, hace la expresión siguiente al else_
