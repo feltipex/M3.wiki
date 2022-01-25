@@ -11,3 +11,5 @@ _if (condición) es true, hace el resultado de if_
 else (≈si no) = si no se cumple la condición de if, hace el segundo resultado
 
 _if (condición) es false, hace el resultado de else_
+
+.slice (0,-1) = quita la última letra
