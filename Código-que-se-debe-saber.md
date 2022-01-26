@@ -1,3 +1,5 @@
+**siempre acabar la línea de código con ;**
+
 var/dim (variable) = número de veces que se lee/hace una acción; valor predetermindo de variable mejor 0; count++ = count+1, se suele usar i como nombre de variable en vez de count
 
 var count = 4 guarda el número 4 en count, mientras que count == 4 compara y te dice si la condición es cierta o no
