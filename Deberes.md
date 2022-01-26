@@ -1,4 +1,4 @@
-_**31 de Enero **_
+_**31 de Enero**_
 
 _Doble Pirámide_
 
