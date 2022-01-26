@@ -1,6 +1,6 @@
-31 de Enero 
+_**31 de Enero **_
 
-Doble Pirámide
+_Doble Pirámide_
 
 var texto="a";
 
