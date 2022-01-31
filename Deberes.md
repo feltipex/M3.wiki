@@ -43,3 +43,25 @@ for(var i = 6; i=>-1; i-1){
     texto=texto.slice(0,-1)
 
 }
+
+o
+
+var texto = "a";
+
+for (var i=0; i<13; i++) {
+
+    if (i < 6) {
+
+        console.log(texto);
+
+        texto = texto + "a";
+
+    } else {
+
+        console.log(texto);
+
+        texto=texto.slice(0,-1);
+
+    }
+
+}
