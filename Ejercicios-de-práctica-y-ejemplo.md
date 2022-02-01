@@ -103,3 +103,35 @@ if (a1[i] < a1[i+1]) {
         console.log("Està desordenat");
 
     }
+
+_**--------------------------------------------------------------------------------------**_
+
+var a1 = [34, 54, 74, 546, 6984];
+
+var max = a1.length-1;
+
+var i = 0;
+
+var situacio = "OK";
+
+for (; i<max; i++) {
+
+    if (a1[i] > a1[i+1]) {
+
+        situacio = "KO";
+
+        break;
+
+    }
+
+}
+
+if (situacio == "OK") {
+
+    console.log(a1 + " Tiene los valores ordenados");
+
+} else {
+
+    console.log(a1 + " No tiene los valores ordenados")
+
+}
