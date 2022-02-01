@@ -85,3 +85,21 @@ for (var i = 0; i<num1.length; i++) {
 }
 
 console.log(num1);
+
+_**--------------------------------------------------------------------------------------**_
+
+var a1 = [34, 54, 74, 546, 6984];
+
+var max = a1.length-1;
+
+var i = 0;
+
+if (a1[i] < a1[i+1]) {
+
+        console.log("Està ordenat");
+
+    } else {
+
+        console.log("Està desordenat");
+
+    }
