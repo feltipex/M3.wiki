@@ -43,3 +43,30 @@ for (var i = 0; i<max; i++) {
 console.log(resultat)
 
 _**--------------------------------------------------------------------------------------**_
+
+var num = [1, -31, 72, -9, 21];
+
+var num2 = [2, 34, 53, -78, 42];
+
+var numarr = num.length;
+
+var resultat = [];
+
+var i = 0;
+
+var u = 1;
+
+while(i<numarr) {
+
+    resultat.push(num[i]+num2[numarr-u]);
+
+    u++;
+
+    i++;
+
+}
+
+console.log(resultat);
+
+_**--------------------------------------------------------------------------------------**_
+
