@@ -138,6 +138,14 @@ if (situacio == "OK") {
 
 _**--------------------------------------------------------------------------------------**_
 
+function dibujarLetra(letra) {
+    console.log(letra)
+}
+
+for (i=0; i<7; i++) {
+    dibujarLetra("b");
+}
+
 function elevar(num1){
 
     var total = num1*num1;
@@ -155,3 +163,19 @@ for (i=0;i<5;i++) {
     console.log(arr);
 
 }
+
+_**--------------------------------------------------------------------------------------**_
+
+function dibujarLetra(letra) {
+
+    console.log(letra)
+
+}
+
+for (i=0; i<7; i++) {
+
+    dibujarLetra("b");
+
+}
+
+_**--------------------------------------------------------------------------------------**_
