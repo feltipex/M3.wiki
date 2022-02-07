@@ -135,3 +135,23 @@ if (situacio == "OK") {
     console.log(a1 + " No tiene los valores ordenados")
 
 }
+
+_**--------------------------------------------------------------------------------------**_
+
+function elevar(num1){
+
+    var total = num1*num1;
+
+    return total;
+
+}
+
+var arr = [2, 4, 7, 8];
+
+for (i=0;i<5;i++) {
+
+    var arr = elevar(arr[i]);
+
+    console.log(arr);
+
+}
