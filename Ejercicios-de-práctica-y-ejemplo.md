@@ -221,6 +221,8 @@ _**-----------------------------------------------------------------------------
 
 var dineroExtra = 0;
 
+var dineromin = 1600;
+
 function calcularNomina(horas) {
 
     if (horas>160) {
@@ -229,12 +231,14 @@ function calcularNomina(horas) {
 
         dineroextra = cantidadExtra * 15;
 
+        console.log("Horas mínimas 160 " + "+ Horas extra "+ cantidadExtra + " = " + (dineromin + dineroextra));
+
+    } else {
+
+        console.log("Usted no ha hecho horas extra");
+
     }
-
-    var dineromin = 1600;
-
-    console.log(dineromin+dineroextra);
 
 }
 
-calcularNomina(180);
+calcularNomina(160);
