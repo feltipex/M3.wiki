@@ -216,3 +216,25 @@ console.log(monedaPais(PrecioTotal, "Francia"));
 console.log(monedaPais(PrecioTotal2, "USA"));
 
 console.log(monedaPais(PrecioTotal3, "England"));
+
+_**--------------------------------------------------------------------------------------**_
+
+var dineroExtra = 0;
+
+function calcularNomina(horas) {
+
+    if (horas>160) {
+
+        var cantidadExtra = horas - 160;
+
+        dineroextra = cantidadExtra * 15;
+
+    }
+
+    var dineromin = 1600;
+
+    console.log(dineromin+dineroextra);
+
+}
+
+calcularNomina(180);
