@@ -242,3 +242,33 @@ function calcularNomina(horas) {
 }
 
 calcularNomina(160);
+
+_**--------------------------------------------------------------------------------------**_
+
+var bebidaprecio = 10; //Sin IVA
+
+console.log("Precio sin IVA = " + bebidaprecio)
+
+var IVA = 1.21;
+
+function ponerIVA (precio) {
+
+    var conIVA = precio * IVA;
+
+    console.log("Precio con IVA = " + conIVA)
+
+    return conIVA;
+
+}
+
+function ponerPropina (conIVA) {
+
+    var propina = conIVA / 20;
+
+    var conPropina = conIVA + propina;
+
+    console.log("Precio final incluyendo propina = " + conPropina);
+
+}
+
+ponerPropina(ponerIVA(bebidaprecio));
