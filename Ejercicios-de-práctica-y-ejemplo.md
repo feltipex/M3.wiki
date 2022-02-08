@@ -179,3 +179,40 @@ for (i=0; i<7; i++) {
 }
 
 _**--------------------------------------------------------------------------------------**_
+
+function PrecioConIVA(precio){
+
+    return precio*1.21;
+
+}
+
+function monedaPais(precio, pais) {
+
+    if (pais == "Francia") {
+
+        return precio + "€";
+
+    } else if (pais == "USA") {
+
+        return precio + "$";
+
+    } else if (pais == "England") {
+
+        return precio + "£";
+
+    }
+
+}
+
+var PrecioTotal = PrecioConIVA(100);
+
+var PrecioTotal2 = PrecioConIVA(200);
+
+var PrecioTotal3 = PrecioConIVA(400);
+
+
+console.log(monedaPais(PrecioTotal, "Francia"));
+
+console.log(monedaPais(PrecioTotal2, "USA"));
+
+console.log(monedaPais(PrecioTotal3, "England"));
