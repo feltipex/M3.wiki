@@ -272,3 +272,25 @@ function ponerPropina (conIVA) {
 }
 
 ponerPropina(ponerIVA(bebidaprecio));
+
+_**--------------------------------------------------------------------------------------**_
+
+function getRnd() {
+
+    var numrandom = Math.random(); 
+
+    var numrandom10 = numrandom * 10; 
+
+    var numrandomredondo = Math.floor(numrandom10); 
+
+    return numrandomredondo;}
+
+var arrayrandom = [];
+
+for (var i = 0; i<5; i++){
+
+arrayrandom.push(getRnd());
+
+}
+
+console.table(arrayrandom);
