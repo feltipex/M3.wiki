@@ -316,3 +316,37 @@ for (var fila = 0; fila<3; fila++) {
     }
 
 }
+
+_**--------------------------------------------------------------------------------------**_
+
+function getRnd() {
+
+    var numrandom = Math.random(); 
+
+    var numrandom10 = numrandom * 10; 
+
+    var numrandomredondo = Math.floor(numrandom10); 
+
+    return numrandomredondo;
+    
+}
+
+var arrayrandom = [];
+
+var arrayrandom2 = [];
+
+var arrayrandom3 = [];
+
+for (var i = 0; i<3; i++) {
+
+    arrayrandom.push(getRnd());
+    
+    arrayrandom2.push(getRnd());
+    
+    arrayrandom3.push(getRnd());
+
+}
+
+var arraysuma = [arrayrandom, arrayrandom2, arrayrandom3];
+
+console.table(arraysuma);
