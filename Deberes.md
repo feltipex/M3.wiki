@@ -65,3 +65,11 @@ for (var i=0; i<13; i++) {
     }
 
 }
+
+22 de Febrero
+
+//Implementar precios, peso, etcétera, descuentos, y si nos apetece método para quitar un prducto específico
+
+class Carrito
+
+class Producto
