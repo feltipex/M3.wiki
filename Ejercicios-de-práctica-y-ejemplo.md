@@ -350,3 +350,100 @@ for (var i = 0; i<3; i++) {
 var arraysuma = [arrayrandom, arrayrandom2, arrayrandom3];
 
 console.table(arraysuma);
+
+
+
+```class alumnos{```
+    ```constructor(dni,nombre,apellido,max,min){```
+        ```this.dni= dni;```
+        ```this.nombre=nombre;```
+        ```this.apellido=apellido;```
+        ```this.max=max;```
+        ```this.min=min;```
+        ```this.media =(max+min)/2;```
+    ```}```
+```}```
+
+```class aula{```
+    ```constructor(){```
+        ```this.alumnos=[];```
+        ```this.notasMedias = [];```
+        ```this.mediaAula= 0;```
+        ```this.notaMax = 0;```
+        ```this.notaMin = 10;```
+        ```this.tmpNotaTotal = 0;```
+    ```}```
+    ```agregarAlumnos(alumno){```
+        ```if(alumno.max > this.notaMax  ) {```
+            ```this.notaMax = alumno.max;```
+        ```}```
+        ```if(alumno.min < this.notaMin  ) {```
+            ```this.notaMin = alumno.min;```
+        ```}```
+        ```this.alumnos.push(alumno);```
+        ```this.tmpNotaTotal += alumno.media;```
+        ```this.media = this.tmpNotaTotal/this.alumnos.length;```
+       
+    ```}```
+    ```obtenerTodosAlumnos(){```
+        ```return this.alumnos;```
+    ```}```
+    ```agregarMedias(){```
+        ```this.notasMedias.push(alummno.media);```
+    ```}```
+    ```calculoMediaAula(){```
+        ```console.log("calculoMediaAula");```
+        ```var suma=0;```
+        ```for (var i=0; i<this.notasMedias.length; i++) {```
+            ```suma= suma+ this.notasMedias[i];```
+        ```}```
+        ```this.mediaAula =  suma/(this.alumnos.length + 1);```
+    ```}```
+    ```obtenerMediaAula() {```
+        ```return this.mediaAula;```
+    ```}```
+   
+```}```
+```class instituto{```
+    ```constructor(){```
+        ```this.listaAulas= [];```
+        ```this.notasMediasInsti = [];```
+        ```this.mediaInsti= 0;```
+    ```}```
+   ```agregarAulas(aula){```
+        ```this.listaAulas.push(aula);```
+    ```}```
+   ```obtenerAulas(){```
+        ```return this.listaAulas;```
+   ```}```
+   ```agregarNotasMediasPorAula() {```
+       ```this.notasMediasInsti.push(aula.mediaAula);```
+   ```}```
+   ```calculoMediaInsti(){```
+        ```var suma=0;```
+        ```for (var i=0; i<this.notasMediasInsti.length; i++) {```
+            ```suma= suma+ this.notasMediasInsti[i];```
+        ```}```
+        ```this.mediaInsti +=  suma/(this.listaAulas.length + 1);```
+    ```}```
+    ```obtenerMediaAula() {```
+        ```return this.mediaInsti;```
+    ```}```
+```}```
+
+```var a1= new alumnos(123, 'nombre1','apellido1', 10 , 7);```
+```var a2= new alumnos(348, "nombre2","apellido2", 8, 8);```
+```var a3= new alumnos(289, "nombre3","apellido3", 8, 5);```
+```var a4= new alumnos(254, "nombre4","apellido4" , 8, 6);```
+```var a5= new alumnos(345, "nombre5","apellido5" , 7, 5);```
+
+```var aula1= new aula();```
+```aula1.agregarAlumnos(a1);```
+```aula1.agregarAlumnos(a2);```
+```aula1.agregarAlumnos(a3);```
+```aula1.agregarAlumnos(a4);```
+```aula1.agregarAlumnos(a5);```
+
+```console.table(aula1.obtenerTodosAlumnos());```
+```console.log(aula1.obtenerMediaAula());```
+```console.table(aula1);```
