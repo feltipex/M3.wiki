@@ -351,7 +351,7 @@ var arraysuma = [arrayrandom, arrayrandom2, arrayrandom3];
 
 console.table(arraysuma);
 
-
+_**--------------------------------------------------------------------------------------**_
 
 ```class alumnos{```
     ```constructor(dni,nombre,apellido,max,min){```
